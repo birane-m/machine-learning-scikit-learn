@@ -41,11 +41,21 @@ ml-labs/
 ```bash
 git clone https://github.com/birane-m/ml-labs.git
 cd ml-labs
-python3 -m venv .venv && source .venv/bin/activate
+
+# environnement virtuel commun à tous les TP
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
 pip install -r requirements.txt
+
+# rendre ce venv disponible comme noyau dans Jupyter / VS Code
+python -m ipykernel install --user --name ml-labs --display-name "Python (ml-labs)"
+
 jupyter notebook
 ```
-Les notebooks ont été exécutés avec scikit-learn 1.9 et pandas 3.0. Ils lisent leurs données dans `../data/` : il faut donc les lancer depuis leur dossier. Avec scikit-learn ≥ 1.8, des `FutureWarning` peuvent s'afficher au sujet du paramètre `penalty` de `LogisticRegression` : ils n'ont pas d'effet sur les résultats.
+Dans Jupyter, choisir le noyau **Python (ml-labs)**. Les notebooks lisent leurs données dans `../data/`, il faut donc les ouvrir depuis leur dossier `tpXX-…`.
+
+Les notebooks ont été exécutés avec scikit-learn 1.9.1, pandas 3.0.5 et numpy 2.5.3 (versions détaillées dans `requirements.txt`). Avec scikit-learn ≥ 1.8, des `FutureWarning` peuvent s'afficher au sujet du paramètre `penalty` de `LogisticRegression`. Ils n'ont pas d'effet sur les résultats.
 
 ## Crédits
 Les énoncés et le squelette des TP 1 à 8 proviennent du cours *Introduction to Machine Learning* du MSc HPC-AI (MINES ParisTech, 2019-2020) de Chloé-Agathe Azencott ([chagaz/hpc-ai-ml-2019](https://github.com/chagaz/hpc-ai-ml-2019), licence MIT, voir `LICENSE`). Les notebooks ont été mis à jour pour les versions actuelles des bibliothèques, puis complétés : code des exercices, réponses, analyses complémentaires et projet.

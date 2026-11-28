@@ -1,7 +1,17 @@
-numpy
-scipy
-pandas>=2.0
-matplotlib
-seaborn>=0.12
-scikit-learn>=1.2
+# Bibliothèques nécessaires pour exécuter tous les notebooks du dépôt.
+# Versions testées : numpy 2.5.3, scipy 1.18.1, pandas 3.0.5, matplotlib 3.11.2,
+# seaborn 0.13.2, scikit-learn 1.9.1 (Python 3.12 / 3.13).
+#
+# Bornes supérieures : scikit-learn 1.10 supprimera le paramètre `penalty` de
+# LogisticRegression, utilisé dans les TP 5 et 7.
+
+numpy>=2.0,<3
+scipy>=1.11,<2
+pandas>=2.0,<4
+matplotlib>=3.8,<4
+seaborn>=0.13,<0.14
+scikit-learn>=1.5,<1.10
+
+# Jupyter et noyau pour utiliser ce venv dans les notebooks
 jupyter
+ipykernel

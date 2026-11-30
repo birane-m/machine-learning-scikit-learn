@@ -1,4 +1,4 @@
-# ml-labs — Machine learning avec scikit-learn
+# Machine learning avec scikit-learn
 
 Travaux pratiques complets d'introduction au machine learning en Python : de l'ACP aux SVM, en passant par la validation croisée, la régularisation et les méthodes d'ensemble, plus un **projet de régression** sur données réelles.
 
@@ -28,7 +28,7 @@ Chaque TP a son dossier, avec un **notebook exécuté** (code, graphiques et ré
 
 ## Organisation du dépôt
 ```
-ml-labs/
+machine-learning-scikit-learn/
 ├── data/                      # jeux de données utilisés par les TP
 ├── tp01-acp/                  # un dossier par TP : notebook + README
 ├── ...
@@ -39,8 +39,8 @@ ml-labs/
 
 ## Installation
 ```bash
-git clone https://github.com/birane-m/ml-labs.git
-cd ml-labs
+git clone https://github.com/birane-m/machine-learning-scikit-learn.git
+cd machine-learning-scikit-learn
 
 # environnement virtuel commun à tous les TP
 python3 -m venv .venv
